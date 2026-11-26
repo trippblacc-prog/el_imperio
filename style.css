@@ -93,6 +93,7 @@ figure img {
 
 }
 
+
 nav {
 
     position: relative;
@@ -189,7 +190,7 @@ nav ul li a:hover {
     padding: 20px;
     text-align: center;
 
-    animation: heroSlideshow 12s infinite;
+    /*animation: heroSlideshow 12s infinite;*/
 }
 
 @keyframes heroSlideshow {
@@ -199,7 +200,7 @@ nav ul li a:hover {
                 rgba(74, 56, 36, 0.68),
                 rgba(74, 56, 36, 0.78)
             ),
-            url('images/hero-image-1.jpeg');
+            url('images/hero-image-1.jpg');
     }
 
     50%, 95% {
@@ -208,7 +209,7 @@ nav ul li a:hover {
                 rgba(74, 56, 36, 0.67),
                 rgba(74, 56, 36, 0.78)
             ),
-            url('images/hero-image-2.jpeg');
+            url('images/hero-image-2.jpg');
     }
 
     100% {
@@ -217,7 +218,7 @@ nav ul li a:hover {
                 rgba(74, 56, 36, 0.67),
                 rgba(74, 56, 36, 0.78)
             ),
-            url('images/hero-img-2.jpeg');
+            url('images/hero-image-2.jpg');
     }
 }
 
@@ -1397,3 +1398,5 @@ RESPONSIVE
     }
 
 }
+
+
