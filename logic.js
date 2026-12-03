@@ -131,7 +131,7 @@ if (bookingForm) {
             return;
         }
 
-        const hotelWhatsApp = "2347068629376";
+        const hotelWhatsApp = "2347064615336";
         const roomName = rooms[selectedRoom].name;
         
         const checkIn = document.querySelector("#check-in")?.value || "";
