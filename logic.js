@@ -16,8 +16,8 @@ if (options.length > 0 && slide) {
 // ROOM AVAILABILITY DATA
 // =========================
 const rooms = {
-    Standard: { name: "Standard Apartment", available: true },
-    Deluxe: { name: "Deluxe Apartment", available: false },
+    Regular: { name: "Regular Apartment", available: true },
+    Standard: { name: "Standard Apartment", available: false },
     Executive: { name: "Executive Apartment", available: true },
     Premium: { name: "Premium Apartment", available: true }
 };
